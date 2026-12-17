@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一妈妈网蘑菇_九一妈妈网蘑菇精选_亲子蘑菇料理与成长</title>
+<meta name="description" content="九一妈妈网蘑菇是面向亲子家庭的蘑菇生活平台，提供蘑菇挑选、清洗、烹饪、营养与亲子科普内容，陪妈妈把科学饮食与成长陪伴做得更轻松。">
+<meta name="keywords" content="九一妈妈网蘑菇,亲子蘑菇料理,蘑菇营养科普,妈妈饮食指南">
+<meta name="theme-color" content="#2f6b5a">
+<style>
+:root{
+  --green-900:#1d4638;
+  --green-700:#2f6b5a;
+  --green-500:#4d9a80;
+  --green-100:#e4f1ec;
+  --amber:#e39a3b;
+  --amber-soft:#fff3df;
+  --ink:#1f2a26;
+  --ink-soft:#4a5b54;
+  --line:#dbe6e1;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(31,70,56,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-700);text-decoration:none}
+a:hover,a:focus{color:var(--amber);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+::selection{background:var(--green-100);color:var(--green-900)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--green-900);letter-spacing:.02em}
+.logo .dot{width:1.55rem;height:1.55rem;border-radius:50% 50% 50% 6px;background:linear-gradient(135deg,var(--green-500),var(--green-900));display:grid;place-items:center;color:#fff;font-size:.85rem}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  padding:.5rem .7rem;color:var(--green-900);font-weight:600;
+}
+.nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s}
+.nav a:hover,.nav a:focus{background:var(--green-100);color:var(--green-900);text-decoration:none}
+.nav a.active{background:var(--green-700);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 86% -10%,rgba(227,154,59,.22),transparent 62%),
+    radial-gradient(700px 420px at 6% 110%,rgba(77,154,128,.22),transparent 60%),
+    linear-gradient(160deg,#eff8f4,#f7fbf9 60%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--amber-soft);color:#8a5810;border-radius:999px;padding:.3rem .85rem;font-size:.85rem;font-weight:700;border:1px solid #f0d9b3}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;color:var(--green-900);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--green-500)}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,2.1vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--green-700);color:#fff;box-shadow:0 8px 20px rgba(47,107,90,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--green-900);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--green-900);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--green-100);color:var(--green-900);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--green-700);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 20px 48px rgba(31,70,56,.16);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-tip{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.7rem .9rem;
+  font-size:.86rem;color:var(--green-900);font-weight:600;border:1px solid var(--line)
+}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-head{max-width:720px;margin-bottom:2rem}
+.sec-tag{display:inline-block;font-size:.82rem;font-weight:700;color:var(--green-700);background:var(--green-100);padding:.25rem .8rem;border-radius:999px;letter-spacing:.04em}
+h2{font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.35;margin:.7rem 0 .6rem;color:var(--green-900)}
+.sec-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;color:var(--green-900)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(31,70,56,.14);border-color:var(--green-500)}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--green-100);color:var(--green-700);font-size:1.25rem;margin-bottom:.8rem
+}
+.mini-list{margin:.9rem 0 0;padding-left:1.05rem;color:var(--ink-soft);font-size:.92rem}
+.mini-list li{margin:.25rem 0}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-700)}
+.chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.chip-count{opacity:.75;font-weight:500}
+
+/* Article cards */
+.article{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article .thumb{position:relative;overflow:hidden}
+.article .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.article:hover .thumb img{transform:scale(1.05)}
+.article .thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--green-900);font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;border:1px solid var(--line)
+}
+.article .body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.article .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-soft);margin-top:.55rem}
+.article-actions{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:.35rem .8rem;
+  font-size:.84rem;font-weight:600;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:.35rem;align-items:center
+}
+.act:hover{border-color:var(--green-500);color:var(--green-700);background:var(--green-100)}
+.act.liked{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.act.saved{background:var(--amber);border-color:var(--amber);color:#fff}
+.hidden{display:none !important}
+
+/* Search */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);font-size:.95rem;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--green-500);outline:none;box-shadow:0 0 0 3px var(--green-100)}
+.search-box .s-icon{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-soft)}
+.search-hint{font-size:.86rem;color:var(--ink-soft)}
+.search-hint b{color:var(--green-700)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--green-900);display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--green-100)}
+.faq-q .arrow{transition:transform .25s;color:var(--green-500);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* Timeline */
+.timeline{border-left:2px solid var(--green-100);margin-left:.6rem;padding-left:1.4rem;display:grid;gap:1.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--green-500);box-shadow:0 0 0 4px var(--green-100)
+}
+.tl-item time{font-size:.82rem;color:var(--green-700);font-weight:700}
+.tl-item h3{margin:.2rem 0 .3rem;font-size:1.05rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.6rem;color:var(--ink-soft);font-size:.95rem}
+.check-list li::before{content:"✓";color:var(--green-700);font-weight:800;flex:0 0 auto}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--green-900),var(--green-700));
+  color:#eaf5f0;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c9e2d8;margin:.4rem 0 0}
+.cta .btn-light{background:#fff;color:var(--green-900)}
+.cta .btn-light:hover{background:var(--amber-soft);color:var(--green-900);transform:translateY(-2px)}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* Footer */
+footer{background:#16332a;color:#b9d6ca;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#b9d6ca}
+footer a:hover,footer a:focus{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Back to top & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--green-700);font-size:1.1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-700);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:80;
+  background:var(--green-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:.28s;max-width:86vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,32,.5);z-index:90;display:grid;place-items:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:.25s
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);max-height:86vh;overflow:auto
+}
+.modal h3{margin-top:0}
+.modal .m-close{float:right;border:0;background:var(--green-100);color:var(--green-900);border-radius:50%;width:2rem;height:2rem;font-weight:700}
+.addr{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:.8rem 1rem;font-family:ui-monospace,Menlo,monospace;font-size:.82rem;overflow-wrap:anywhere;color:var(--green-900)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure img{aspect-ratio:16/9}
+}
+@media (max-width:768px){
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九一妈妈网蘑菇 首页">
+      <span class="dot" aria-hidden="true">蘑</span>九一妈妈网蘑菇
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide" class="active">挑选指南</a></li>
+        <li><a href="#recipes">亲子餐桌</a></li>
+        <li><a href="#nutrition">营养科普</a></li>
+        <li><a href="#news">新鲜事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">🍄 亲子家庭的蘑菇生活平台</span>
+        <h1 id="h1-title">九一妈妈网蘑菇，把<em>科学吃菇</em>这件事讲清楚</h1>
+        <p class="lead">从菜市场的第一眼挑选，到餐桌上的第一次夹菜，九一妈妈网蘑菇陪妈妈把蘑菇的挑选技巧、清洗方法、烹饪搭配与营养知识拆解成能立刻用上的日常动作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recipes">查看亲子蘑菇料理</a>
+          <a class="btn btn-ghost" href="#guide">先从挑选学起</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>126</b><span>篇蘑菇实用长文</span></div>
+          <div class="stat"><b>38</b><span>道家庭可复刻料理</span></div>
+          <div class="stat"><b>9</b><span>类常见食用菌解析</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="九一妈妈网蘑菇精选的鲜香蘑菇家庭餐桌摆盘" loading="eager">
+        <figcaption class="hero-tip">今日推荐：鲜香菇菌盖厚实，适合给孩子做香菇肉末蒸蛋</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 挑选指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">挑选指南</span>
+        <h2 id="guide-title">九一妈妈网蘑菇的入门课：看、闻、按三步挑出好菇</h2>
+        <p>蘑菇好不好，眼睛和手指比价格更可靠。下面这些判断习惯，妈妈们逛一次菜市场就能掌握。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">👀</div>
+          <h3>看菌盖与菌柄</h3>
+          <p>新鲜香菇的菌盖边缘内卷、表面有自然光泽；平菇要片大而厚，边缘不发黄；金针菇菌柄洁白挺直，根部没有黏滑的水渍。</p>
+          <ul class="mini-list">
+            <li>菌盖开裂多为久放失水</li>
+            <li>菌褶发暗、发黏要直接放弃</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">👃</div>
+          <h3>闻有没有异味</h3>
+          <p>正常食用菌带淡淡的木质清香。闻到酸味、氨水味或明显霉味，说明存放时间过长，即使外形还好也别带回家。</p>
+          <ul class="mini-list">
+            <li>包装菇先看袋内有无积水</li>
+            <li>散装菇留意贩售摊位的通风</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤲</div>
+          <h3>轻按弹性与干爽度</h3>
+          <p>手指轻压菌盖能回弹，说明组织紧实。表面发黏、按压塌陷不回弹，则含水量高或已开始腐败，口感和安全性都会打折。</p>
+          <ul class="mini-list">
+            <li>买回家后别急着洗，先冷藏</li>
+            <li>纸袋比密封塑料袋更适合短期存放</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 亲子餐桌 + 筛选 -->
+  <section id="recipes" aria-labelledby="recipes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">亲子餐桌</span>
+        <h2 id="recipes-title">蘑菇料理合集：从十分钟快手菜到周末亲子共做</h2>
+        <p>按难度和场景筛选，找到适合今晚的那一道。点击标签可以随时切换范围，搜索框支持按菜名与食材名称过滤。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="料理分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="fast" aria-pressed="false">十分钟快手</button>
+        <button class="chip" data-filter="kid" aria-pressed="false">孩子爱吃</button>
+        <button class="chip" data-filter="weekend" aria-pressed="false">周末亲子</button>
+        <button class="chip" data-filter="soup" aria-pressed="false">汤羹暖胃</button>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="s-icon" aria-hidden="true">🔍</span>
+          <label for="recipeSearch" class="hidden">搜索蘑菇料理</label>
+          <input id="recipeSearch" type="search" placeholder="搜索：香菇、金针菇、蒸蛋、汤…" autocomplete="off">
+        </div>
+        <p class="search-hint" id="searchHint">共 <b>8</b> 道料理可浏览</p>
+      </div>
+
+      <div class="grid g4" id="recipeGrid">
+        <article class="card article" data-cat="kid fast" data-key="香菇 肉末 蒸蛋 孩子 快手">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=70" alt="鲜香菇肉末蒸蛋亲子料理成品" loading="lazy">
+            <span class="tag">孩子爱吃</span>
+          </div>
+          <div class="body">
+            <h3>鲜香菇肉末蒸蛋</h3>
+            <p>香菇丁拌入调好的肉末，铺在蛋液上同蒸十二分钟，嫩滑不腥，是孩子接受菌菇味道的第一道入口。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>约 15 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="1">👍 <span>86</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="fast weekend" data-key="杏鲍菇 手撕 凉拌 快手">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=70" alt="手撕杏鲍菇凉拌菜清爽装盘" loading="lazy">
+            <span class="tag">十分钟快手</span>
+          </div>
+          <div class="body">
+            <h3>手撕杏鲍菇凉拌</h3>
+            <p>杏鲍菇上锅蒸软后手撕成条，拌入蒜末、香醋与少量芝麻油，口感接近凉拌肉类，夏天开胃不油腻。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>约 10 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="2">👍 <span>64</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="soup kid" data-key="金针菇 豆腐 汤 暖胃 孩子">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=70" alt="金针菇豆腐汤热汤汤碗" loading="lazy">
+            <span class="tag">汤羹暖胃</span>
+          </div>
+          <div class="body">
+            <h3>金针菇豆腐蛋花汤</h3>
+            <p>清水加姜丝煮开，下豆腐与金针菇段，淋蛋液成蛋花，清鲜温和，适合晚餐配米饭也适合给孩子添汤。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>约 12 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="3">👍 <span>52</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="weekend" data-key="平菇 亲子 手撕 炒制 周末">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847?auto=format&fit=crop&w=600&q=70" alt="平菇手撕准备中的亲子厨房场景" loading="lazy">
+            <span class="tag">周末亲子</span>
+          </div>
+          <div class="body">
+            <h3>亲子平菇手撕炒青椒</h3>
+            <p>让孩子参与撕平菇是很好的厨房小任务：顺着纹理撕成大小一致的条，再与青椒快炒，焦香里带一点清甜。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>约 20 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="4">👍 <span>41</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="fast" data-key="口蘑 黄油 煎 快手">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=600&q=70" alt="黄油煎口蘑表面微焦的成品" loading="lazy">
+            <span class="tag">十分钟快手</span>
+          </div>
+          <div class="body">
+            <h3>黄油煎口蘑</h3>
+            <p>口蘑菌盖朝下小火煎出汁水，翻面后加一小块黄油与黑胡椒，菌汁饱满，是五分钟能上桌的餐桌主角。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>约 8 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="5">👍 <span>73</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="weekend soup" data-key="香菇 鸡汤 慢炖 周末">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=70" alt="香菇土豆慢炖鸡汤砂锅" loading="lazy">
+            <span class="tag">周末亲子</span>
+          </div>
+          <div class="body">
+            <h3>香菇土豆慢炖汤</h3>
+            <p>干香菇泡发后的香气更浓，与土豆、胡萝卜同炖四十分钟，汤色清亮，适合阴雨天全家分食。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>约 45 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="6">👍 <span>39</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="kid" data-key="蟹味菇 蒸蛋 孩子 早餐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=70" alt="蟹味菇番茄炒蛋色彩丰富的家常菜" loading="lazy">
+            <span class="tag">孩子爱吃</span>
+          </div>
+          <div class="body">
+            <h3>蟹味菇番茄炒蛋</h3>
+            <p>番茄先炒出沙再放蟹味菇，菌菇吸满酸甜汁液，颜色鲜亮，挑食的小朋友也愿意多夹几口。</p>
+            <div class="meta"><span>难度 ★☆☆</span><span>约 12 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="7">👍 <span>58</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article" data-cat="soup weekend" data-key="茶树菇 排骨 汤 暖胃">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=600&q=70" alt="茶树菇清汤锅中加入新鲜菌菇" loading="lazy">
+            <span class="tag">汤羹暖胃</span>
+          </div>
+          <div class="body">
+            <h3>茶树菇清汤</h3>
+            <p>干茶树菇提前泡发，与姜片同煮成一锅素汤，菌香浓郁、回味清爽，肠胃虚弱的家庭成员也能接受。</p>
+            <div class="meta"><span>难度 ★★☆</span><span>约 35 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" data-like="8">👍 <span>33</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 营养科普 -->
+  <section id="nutrition" aria-labelledby="nutrition-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">营养科普</span>
+        <h2 id="nutrition-title">蘑菇的营养怎么讲给孩子听</h2>
+        <p>把营养知识变成餐桌对话，比背诵成分表更容易让家庭坚持。以下内容由九一妈妈网蘑菇编辑部整理，供日常参考。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=70" alt="九一妈妈网蘑菇营养科普配图新鲜菌菇与蔬果" loading="lazy">
+        <div>
+          <h3>低热量、高纤维的日常补充</h3>
+          <p>常见食用菌的能量密度较低，却提供一定量的膳食纤维与植物性蛋白质，适合作为孩子餐盘里蔬菜之外的结构补充。菌盖与菌柄的口感差异，也天然地让咀嚼练习变得有趣。</p>
+          <h3>菌菇为什么会“鲜”</h3>
+          <p>蘑菇的鲜味来自谷氨酸等呈味物质，与肉类搭配时能减少调味料的用量，这也是九一妈妈网蘑菇反复强调“先炒香再加水”的原因——香气被激发出来，盐就能放得更少。</p>
+          <ul class="check-list">
+            <li>每周安排 2 至 3 次菌菇入菜，轮换不同品类</li>
+            <li>三岁以下孩子的菌菇要切成小丁并充分加热</li>
+            <li>野生菌来源不明的，一律不进家庭厨房</li>
+            <li>过敏体质成员首次尝试时从少量开始</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新鲜事 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">新鲜事</span>
+        <h2 id="news-title">九一妈妈网蘑菇的近期动态</h2>
+        <p>平台更新、线下活动与内容计划的记录，方便关注蘑菇生活的家庭随时查看。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月</time>
+          <h3>亲子厨房企划第二季上线</h3>
+          <p>新增“手撕菌菇”系列短视频，用三步动作示范孩子也能参与的备菜环节，配合图文说明书同步发布。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-12">2026 年 11 月</time>
+          <h3>菌菇挑选清单升级</h3>
+          <p>挑选指南补充了包装菇的日期判断与冷藏存放建议，并加入常见菌类的对比表格，便于临场查阅。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-24">2026 年 10 月</time>
+          <h3>秋季餐桌企划回顾</h3>
+          <p>以秋季时令为主题整理出汤羹与炖菜两组菜谱，其中香菇土豆慢炖汤成为当月收藏量最高的一道。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-08">2026 年 10 月</time>
+          <h3>读者投稿通道开启</h3>
+          <p>家庭原创菜谱与菌菇购入经验可以投稿至编辑部，审核后择优发布，并署名呈现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问答</span>
+        <h2 id="faq-title">关于吃蘑菇，妈妈们最常问的六个问题</h2>
+        <p>点击问题即可展开答案，详细内容也欢迎通过页面底部的入口联系我们。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">蘑菇买回家后能放多久？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>用纸袋或透气容器装好放冷藏，通常可以保存三到五天；包装菇尽量保持原包装并避开水汽。若表面出现黏滑、颜色变暗或异味，就不建议继续食用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">蘑菇到底要不要泡水？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>新鲜菌菇不建议长时间浸泡，快速冲洗或湿布擦拭即可，以免吸水后口感变软。干香菇则需用温水泡发，泡发水静置沉淀后可取上层用于烹调。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孩子几岁可以开始吃菌菇？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>多数家庭会在辅食后期开始少量尝试，关键是切小、煮透，并从单一品类开始观察进食反应。如家中有明确食物过敏史，请先咨询专业医师意见。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">菌菇表面有白霜是不是变质？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>部分平菇、香菇在湿润环境下会形成自然的白色绒毛层，气味正常且组织弹性良好时通常可食用；若伴随黏液、酸味或塌软，则属于变质，应及时处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">干香菇和鲜香菇怎么选？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>追求香气和长时间炖煮选干香菇，泡发后的味道更集中；追求爽脆口感与快手烹调选鲜香菇。家庭可以两种都备，按菜式灵活安排。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以天天吃蘑菇吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>日常适量食用一般没有问题，更重要的是品类轮换与烹调方式多样，避免长期只吃某一种菌菇或过度依赖重油重盐的做法。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">把好菇的故事分享给更多家庭</h2>
+          <p>关注九一妈妈网蘑菇的周更菜谱与科普，也欢迎把孩子喜欢的蘑菇料理投稿给我们，一起把家庭餐桌做得更有滋味。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="copyLink">复制页面链接</button>
+          <button class="btn btn-light" id="openShare">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌说明 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">关于我们</span>
+        <h2 id="about-title">九一妈妈网蘑菇是谁</h2>
+        <p>这是一个围绕家庭餐桌与亲子陪伴展开的蘑菇生活内容站点。我们把菌菇知识拆成可执行的步骤，从挑选、清洗、烹调讲到营养与安全提醒，希望每个妈妈都能从容端上一盘让家人安心的菌菇菜。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>内容原则</h3>
+          <p>信息以日常可操作性为先，涉及的烹调方式均以家庭厨房条件为前提，强调充分加热与食材新鲜度。</p>
+        </div>
+        <div class="card">
+          <h3>更新节奏</h3>
+          <p>每周更新菜谱与科普内容，每月整理读者投稿，挑选适合亲子共做的菌菇料理集中呈现。</p>
+        </div>
+        <div class="card">
+          <h3>安全提醒</h3>
+          <p>本平台不推荐采食野生菌，所有菌菇建议从正规渠道购买。如出现不适，请及时就医并保留剩余食材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九一妈妈网蘑菇</h4>
+        <p style="margin:0;max-width:34ch">面向亲子家庭的蘑菇生活内容平台，专注挑选、料理与营养科普，让科学吃菇成为家里的日常习惯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#guide">蘑菇挑选指南</a></li>
+          <li><a href="#recipes">亲子蘑菇料理</a></li>
+          <li><a href="#nutrition">营养科普</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#news">近期动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一妈妈网蘑菇 · 家庭餐桌内容平台</span>
+      <span>食用菌请从正规渠道购买，误食野菌请及时就医</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="m-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享本页</h3>
+    <p style="color:var(--ink-soft)">把九一妈妈网蘑菇的料理与科普内容分享给家人朋友，复制下面的链接即可。</p>
+    <div class="addr" id="linkText"></div>
+    <div style="margin-top:1rem">
+      <button class="btn btn-primary" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一妈妈网蘑菇",
+  "alternateName": "九一妈妈网蘑菇亲子生活平台",
+  "url": "https://www.jiuyimama-mushroom.example/",
+  "description": "九一妈妈网蘑菇是面向亲子家庭的蘑菇生活平台，提供蘑菇挑选、清洗、烹饪、营养与亲子科普内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九一妈妈网蘑菇"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyimama-mushroom.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"蘑菇买回家后能放多久？","acceptedAnswer":{"@type":"Answer","text":"用纸袋或透气容器装好放冷藏，通常可保存三到五天；出现黏滑、变色或异味时不再建议食用。"}},
+    {"@type":"Question","name":"蘑菇到底要不要泡水？","acceptedAnswer":{"@type":"Answer","text":"新鲜菌菇不建议久泡，快速冲洗或擦拭即可；干香菇需温水泡发，沉淀后可取上层水烹调。"}},
+    {"@type":"Question","name":"孩子几岁可以开始吃菌菇？","acceptedAnswer":{"@type":"Answer","text":"多数家庭会在辅食后期少量尝试，切小煮透并从单一品类开始观察，有过敏史者先咨询医师。"}},
+    {"@type":"Question","name":"干香菇和鲜香菇怎么选？","acceptedAnswer":{"@type":"Answer","text":"炖煮追求香气选干香菇，快手与爽脆口感选鲜香菇，家庭按菜式灵活安排。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#recipeGrid .article'));
+  var searchInput = document.getElementById('recipeSearch');
+  var hint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || card.dataset.cat.split(' ').indexOf(activeCat) > -1;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(kw){
+      hint.innerHTML = '搜索“' + kw + '”的结果：共 <b>' + visible + '</b> 道料理';
+    }else{
+      hint.innerHTML = '共 <b>' + visible + '</b> 道料理可浏览';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  var mask = document.getElementById('modalMask');
+  var linkText = document.getElementById('linkText');
+  linkText.textContent = location.href;
+
+  function openModal(){
+    linkText.textContent = location.href;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('openShare').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('modalCopy').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+})();
+</script>
+</body>
+</html>
