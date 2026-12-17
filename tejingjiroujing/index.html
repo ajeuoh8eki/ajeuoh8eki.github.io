@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>特警肌肉精牛_特警健身训练营_体能塑造硬核训练</title>
+<meta name="description" content="特警肌肉精牛是专注硬核体能塑造的训练社群品牌，围绕特警肌肉精牛的系统训练、营养管理与实战力量课程，提供专业进阶方案。">
+<meta name="keywords" content="特警肌肉精牛,特警健身训练营,体能塑造,硬核训练">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="特警肌肉精牛_特警健身训练营_体能塑造硬核训练">
+<meta property="og:description" content="特警肌肉精牛专注硬核体能塑造，融合力量、耐力与实战训练，打造专业进阶课程体系。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#123a4d;
+  --brand-2:#1f6f7f;
+  --accent:#e2653a;
+  --accent-soft:#fbe9e1;
+  --ink:#14232b;
+  --ink-2:#3d5160;
+  --line:#dfe6ea;
+  --bg:#f4f8f9;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(18,58,77,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand);
+  color:#d9eef3;
+  font-size:.82rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar strong{color:#fff}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.9rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:.2rem}
+nav.main-nav a{
+  display:block;padding:.55rem .78rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+nav.main-nav a.active{color:#fff;background:var(--brand-2)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--brand);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(10,32,42,.90),rgba(18,58,77,.78) 55%,rgba(31,111,127,.60)),
+    url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{
+  padding:clamp(3rem,7vw,6rem) 0;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.02em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d6e9ef;max-width:38em}
+.hero .badge{
+  display:inline-block;background:rgba(226,101,58,.92);color:#fff;font-size:.8rem;
+  padding:.25rem .8rem;border-radius:999px;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(226,101,58,.38)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:.9rem}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;
+  padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.22);color:#e4f2f6;
+}
+.hero-card li:last-child{border-bottom:none}
+.hero-card b{color:#ffd9c8}
+
+/* 通用 section */
+section.block{padding:clamp(2.8rem,6vw,4.6rem) 0}
+section.alt{background:var(--bg-2)}
+.sec-head{max-width:760px;margin-bottom:2.2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.05rem)}
+.sec-head p{color:var(--ink-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;box-shadow:var(--shadow);transition:transform .2s;
+}
+.stat:hover{transform:translateY(-4px)}
+.stat .num{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--brand-2);display:block}
+.stat .lab{font-size:.9rem;color:var(--ink-2)}
+
+/* 课程卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,58,77,.16);border-color:#c9dde3}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce8ec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.8rem;top:.8rem;background:var(--brand);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;margin-bottom:.45rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.card-meta{font-size:.82rem;color:#6b8492;margin-bottom:.8rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.card-foot .price{color:var(--accent);font-weight:800}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:13rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(31,111,127,.14)}
+.no-result{
+  padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-2);background:#fff;text-align:center;display:none;
+}
+
+/* 训练解析 */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.figure-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.figure-card figcaption{font-size:.85rem;color:var(--ink-2);padding:.85rem 1rem;border-top:1px solid var(--line)}
+.steps{counter-reset:s}
+.steps li{
+  position:relative;padding-left:2.6rem;margin-bottom:1.15rem;
+}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.05rem;width:1.8rem;height:1.8rem;border-radius:50%;
+  background:var(--brand-2);color:#fff;font-size:.85rem;font-weight:700;
+  display:grid;place-items:center;
+}
+.steps h3{font-size:1.02rem;margin-bottom:.2rem}
+.steps p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 人物评价 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s;
+}
+.person:hover{transform:translateY(-4px)}
+.person-top{display:flex;align-items:center;gap:.85rem}
+.person-top img{width:62px;height:62px;border-radius:50%;object-fit:cover;flex:none}
+.person-top h3{font-size:1rem;margin:0}
+.person-top span{font-size:.82rem;color:#6b8492}
+.person p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.like-row{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.4rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:700}
+.fav-btn{border:none;background:none;font-size:1.05rem;cursor:pointer;line-height:1;padding:.2rem .3rem;color:#9db2be;transition:transform .2s,color .2s}
+.fav-btn.on{color:#e2a53a;transform:scale(1.15)}
+
+/* 资讯列表 */
+.news-list li{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);
+  align-items:start;
+}
+.news-list li:last-child{border-bottom:none}
+.news-date{
+  background:var(--bg);border-radius:10px;text-align:center;padding:.5rem;font-size:.8rem;color:var(--brand-2);font-weight:700;
+}
+.news-list h3{font-size:1rem;margin-bottom:.25rem}
+.news-list p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news-list a:hover h3{color:var(--accent)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+
+/* 订阅/行动 */
+.cta{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d6e9ef}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1;min-width:12rem;border:none;border-radius:999px;padding:.75rem 1.1rem;font-size:.92rem;
+}
+.cta input:focus{outline:3px solid rgba(255,255,255,.55);outline-offset:2px}
+.cta .note{font-size:.82rem;color:#c3dde5;margin-top:.6rem}
+
+/* 页脚 */
+footer.site-foot{background:#0e2a35;color:#b9d2da;padding:3rem 0 1.4rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-2);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,58,77,.32);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(14,42,53,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,32,42,.62);display:none;place-items:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:var(--bg);border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--ink-2);font-size:1.05rem;
+}
+.modal label{display:block;font-size:.88rem;margin:.7rem 0 .3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;font-family:inherit;
+}
+.modal textarea{min-height:90px;resize:vertical}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr;gap:1.8rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(18,58,77,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;width:92%;margin:0 auto}
+  nav.main-nav a{padding:.75rem .6rem;border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .head-inner{position:relative}
+  .grid-3,.people{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0;width:100%}
+  .news-list li{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>特警肌肉精牛 · 硬核体能训练社群 · 2026 冬季训练季开放报名</span>
+    <span>训练咨询：<strong>400-826-1198</strong></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="特警肌肉精牛 首页">
+      <span class="mark">特</span>特警肌肉精牛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#courses">训练课程</a></li>
+        <li><a href="#method">训练解析</a></li>
+        <li><a href="#people">学员口碑</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="badge">HARD CORE · 硬核体能塑造</span>
+        <h1 id="heroTitle">特警肌肉精牛：让力量、耐力与决心同步生长</h1>
+        <p class="lead">特警肌肉精牛不是一处普通的健身房，而是一套围绕硬核体能塑造打造的完整训练体系。我们把力量训练、耐力循环、柔韧恢复与实战情境模拟串成闭环，用可量化的阶段目标，帮助普通训练者一步步建立起稳定的肌肉基础与持续输出的能力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看训练课程</a>
+          <a class="btn btn-ghost" href="#method">了解训练解析</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制首页链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="训练季关键数据">
+        <h2>2026 冬季训练季数据</h2>
+        <ul>
+          <li><span>在训学员</span><b>1280+ 人</b></li>
+          <li><span>认证体能教练</span><b>36 位</b></li>
+          <li><span>课程完成率</span><b>92.4%</b></li>
+          <li><span>平均周期</span><b>12 周</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BRAND PHILOSOPHY</span>
+        <h2 id="aboutTitle">品牌理念：把训练变成一种可坚持的能力</h2>
+        <p>特警肌肉精牛相信，肌肉不是审美终点，而是执行力的载体。我们以特警体能标准为参照，拆解出普通训练者可以承接的强度阶梯，让每一次训练都有明确的目的与反馈。</p>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><span class="num">12</span><span class="lab">周标准训练周期</span></div>
+        <div class="stat" role="listitem"><span class="num">4.6</span><span class="lab">阶段体能进步评分</span></div>
+        <div class="stat" role="listitem"><span class="num">3</span><span class="lab">训练强度分级</span></div>
+        <div class="stat" role="listitem"><span class="num">98%</span><span class="lab">学员续课意愿</span></div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.6rem">
+        <div>
+          <h3>为什么叫“精牛”</h3>
+          <p>“精牛”在资深训练者口中，指那种既能负重推进、又能长时间保持输出节奏的身体状态。特警肌肉精牛把这种状态拆成三个可训练的维度：绝对力量、肌肉耐力与心肺恢复速度。我们不做单一维度的堆量，而是用循环训练与周期化计划，让三者在同一周期内彼此支撑。</p>
+          <h3>训练之外，我们更在意什么</h3>
+          <p>特警肌肉精牛的教练团队会为每位学员建立训练档案，记录握力、核心稳定性、最大摄氧量估算值与恢复心率。数据不是为了制造焦虑，而是为了让进步可被看见。我们也强调睡眠与营养的基础作用，训练强度越高，越需要稳定的生活节律作为支撑。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=70" alt="特警肌肉精牛训练营学员正在进行负重稳态训练" loading="lazy" width="900" height="600">
+          <figcaption>学员在教练指导下完成负重稳态训练，重点控制躯干姿态与呼吸节奏。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="courses" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">TRAINING PROGRAM</span>
+        <h2 id="coursesTitle">训练课程：按目标与基础分层设计</h2>
+        <p>课程分为入门、进阶与实战三档，可按训练目标与当前体测水平筛选，也可用关键词快速检索适合你的训练方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部课程</button>
+        <button class="chip" data-filter="基础塑性">基础塑性</button>
+        <button class="chip" data-filter="力量进阶">力量进阶</button>
+        <button class="chip" data-filter="耐力循环">耐力循环</button>
+        <button class="chip" data-filter="实战模拟">实战模拟</button>
+        <div class="search-box">
+          <label class="sr-only" for="courseSearch">搜索课程</label>
+          <input id="courseSearch" type="search" placeholder="搜索课程名称或关键词">
+        </div>
+      </div>
+
+      <div class="grid-3" id="courseGrid">
+        <article class="card" data-cat="基础塑性" data-name="零基础力量塑性计划">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛零基础力量塑性计划课堂现场" loading="lazy" width="700" height="440">
+            <span class="tag">基础塑性</span>
+          </div>
+          <div class="card-body">
+            <h3>零基础力量塑性计划</h3>
+            <p>从动作模式矫正开始，重建深蹲、推举与硬拉的发力顺序，适合久坐人群建立稳定肌肉基础。</p>
+            <div class="card-meta">周期 8 周 · 每周 3 次 · 小班制</div>
+            <div class="card-foot">
+              <span class="price">¥1280 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="力量进阶" data-name="复合动作力量进阶营">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛复合动作力量进阶营负重训练" loading="lazy" width="700" height="440">
+            <span class="tag">力量进阶</span>
+          </div>
+          <div class="card-body">
+            <h3>复合动作力量进阶营</h3>
+            <p>围绕深蹲、硬拉、卧推与引体四大复合动作建立周期化强度安排，突破力量平台期。</p>
+            <div class="card-meta">周期 12 周 · 每周 4 次 · 体测跟踪</div>
+            <div class="card-foot">
+              <span class="price">¥2480 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="耐力循环" data-name="高强度间歇耐力循环课">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛高强度间歇耐力循环课训练场景" loading="lazy" width="700" height="440">
+            <span class="tag">耐力循环</span>
+          </div>
+          <div class="card-body">
+            <h3>高强度间歇耐力循环课</h3>
+            <p>以循环站形式组合推拉、跳跃与搬运，训练心肺恢复速度与肌肉持续输出能力。</p>
+            <div class="card-meta">周期 6 周 · 每周 3 次 · 团课</div>
+            <div class="card-foot">
+              <span class="price">¥980 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="实战模拟" data-name="特警实战体能模拟营">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛实战体能模拟营户外情景训练" loading="lazy" width="700" height="440">
+            <span class="tag">实战模拟</span>
+          </div>
+          <div class="card-body">
+            <h3>特警实战体能模拟营</h3>
+            <p>模拟负重行进、障碍翻越与短时爆发场景，在安全可控条件下训练应急体能储备。</p>
+            <div class="card-meta">周期 10 周 · 每周 4 次 · 户外+室内</div>
+            <div class="card-foot">
+              <span class="price">¥3280 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基础塑性" data-name="核心稳定与体态修复课">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛核心稳定与体态修复课训练细节" loading="lazy" width="700" height="440">
+            <span class="tag">基础塑性</span>
+          </div>
+          <div class="card-body">
+            <h3>核心稳定与体态修复课</h3>
+            <p>针对含胸、骨盆前倾等常见体态问题，通过核心控制与呼吸训练改善动作效率。</p>
+            <div class="card-meta">周期 6 周 · 每周 2 次 · 小班制</div>
+            <div class="card-foot">
+              <span class="price">¥899 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="耐力循环" data-name="负重搬运与携行耐力课">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=700&q=70" alt="特警肌肉精牛负重搬运与携行耐力课场景" loading="lazy" width="700" height="440">
+            <span class="tag">耐力循环</span>
+          </div>
+          <div class="card-body">
+            <h3>负重搬运与携行耐力课</h3>
+            <p>学习抱、扛、拉等基础携行技术，提升在长距离与复杂路面下的身体控制能力。</p>
+            <div class="card-meta">周期 8 周 · 每周 3 次 · 户外</div>
+            <div class="card-foot">
+              <span class="price">¥1680 起</span>
+              <button class="mini-btn fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的课程，换个关键词试试，例如“力量”或“耐力”。</p>
+    </div>
+  </section>
+
+  <section class="block" id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">TRAINING ANALYSIS</span>
+        <h2 id="methodTitle">训练解析：一个周期是怎么运转的</h2>
+        <p>特警肌肉精牛的每个训练周期，都遵循“评估—建构—强化—整合”的四段式逻辑。理解这套逻辑，比记住单个动作更有价值。</p>
+      </div>
+
+      <div class="two-col">
+        <ol class="steps">
+          <li>
+            <h3>先评估，再动笔</h3>
+            <p>入营首课完成体测，包括动作筛查、握力、核心耐力与静息心率。教练据此确定初始负荷与每周训练频率，避免盲目上强度。</p>
+          </li>
+          <li>
+            <h3>建构阶段：把动作做对</h3>
+            <p>这一阶段以技术质量为先，控制动作节奏与呼吸配合，重点建立髋、肩与核心的协同模式，为后续加量打底。</p>
+          </li>
+          <li>
+            <h3>强化阶段：在可控范围内加量</h3>
+            <p>通过周期化的负荷递增与容量调整，逐步逼近个人力量上限，同时保留恢复窗口，防止过度疲劳累积。</p>
+          </li>
+          <li>
+            <h3>整合阶段：把力量用出去</h3>
+            <p>将力量与耐力循环、情境模拟结合，训练学员在疲劳状态下保持动作质量的能力，这也是特警实战体能训练的核心精神。</p>
+          </li>
+        </ol>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=900&q=70" alt="特警肌肉精牛教练在训练间歇为学员记录体能数据" loading="lazy" width="900" height="620">
+          <figcaption>教练在训练间歇记录学员的心率与动作表现，用于下一阶段负荷调整。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STUDENT VOICES</span>
+        <h2 id="peopleTitle">学员口碑：来自训练场上的真实反馈</h2>
+        <p>以下是本期学员在完成阶段训练后的自述节选，涵盖体能变化、训练感受与坚持经验。</p>
+      </div>
+
+      <div class="people">
+        <article class="person">
+          <div class="person-top">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="特警肌肉精牛学员陈立川头像" loading="lazy" width="200" height="200">
+            <div>
+              <h3>陈立川</h3>
+              <span>互联网从业者 · 训练 14 周</span>
+            </div>
+          </div>
+          <p>“以前跑步只能撑二十分钟，现在能完成四十分钟的稳态输出，深蹲重量也翻了一倍。教练给的数据表让我清楚每次进步发生在哪。”</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="128">👍 128</button>
+            <button class="fav-btn" type="button" aria-label="收藏该学员反馈">☆</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="person-top">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="特警肌肉精牛学员林知夏头像" loading="lazy" width="200" height="200">
+            <div>
+              <h3>林知夏</h3>
+              <span>中学体育教师 · 训练 10 周</span>
+            </div>
+          </div>
+          <p>“最打动我的是他们对动作细节的较真。含胸问题改善后，上课示范一整天也不觉得累了，耐力循环课更是把我的心肺练扎实了。”</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="96">👍 96</button>
+            <button class="fav-btn" type="button" aria-label="收藏该学员反馈">☆</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <div class="person-top">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="特警肌肉精牛学员周维邦头像" loading="lazy" width="200" height="200">
+            <div>
+              <h3>周维邦</h3>
+              <span>退役士兵 · 训练 12 周</span>
+            </div>
+          </div>
+          <p>“实战模拟营的场景设计很接近我当年的训练感受，负重携行和障碍翻越都做了安全降阶，既能刺激体能又不会受伤。”</p>
+          <div class="like-row">
+            <button class="like-btn" type="button" data-count="154">👍 154</button>
+            <button class="fav-btn" type="button" aria-label="收藏该学员反馈">☆</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS & COLUMN</span>
+        <h2 id="newsTitle">资讯动态与训练专栏</h2>
+        <p>关注特警肌肉精牛的训练动态与专栏更新，获取周期安排、体能解析与社群活动信息。</p>
+      </div>
+
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026.12.03</span>
+          <div>
+            <h3><a href="#join">冬季训练季开放报名，新增两处户外实战模拟场地</a></h3>
+            <p>本期冬季训练季在原有室内场馆基础上，增设两处户外情景训练场地，用于负重行进与障碍翻越模块，名额按报名顺序开放。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.11.21</span>
+          <div>
+            <h3><a href="#method">硬核体能训练中，恢复心率为什么值得每天记录</a></h3>
+            <p>恢复心率反映训练后的自主神经状态。教练团队建议学员在晨起与训练后各记录一次，用于判断当日训练强度是否需要下调。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.11.08</span>
+          <div>
+            <h3><a href="#courses">力量进阶营升级：新增周期化强度对照表</a></h3>
+            <p>新版力量进阶营加入周度强度对照表，学员可以清楚看到本周负荷与前两周的关系，减少加量过程中的主观猜测。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.10.26</span>
+          <div>
+            <h3><a href="#about">特警肌肉精牛社群开放“训练伙伴”配对计划</a></h3>
+            <p>为提升训练坚持率，社群推出训练伙伴配对计划，按训练时段与目标分组，鼓励学员相互监督完成每周计划。</p>
+          </div>
+        </li>
+        <li>
+          <span class="news-date">2026.10.12</span>
+          <div>
+            <h3><a href="#method">从携行耐力谈身体结构：核心稳定的三种训练思路</a></h3>
+            <p>长距离携行对核心稳定提出很高要求。专栏梳理了抗伸展、抗旋转与抗侧屈三类训练思路，帮助学员按需选择练习动作。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于体能、强度与坚持</h2>
+        <p>整理了咨询中被问得最多的几个问题，帮助你在报名之前把关键信息弄清楚。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有训练基础，可以参加特警肌肉精牛的课程吗？</button>
+          <div class="faq-a">可以。零基础力量塑性计划与核心稳定课程就是为初次系统训练的人设计的，从动作模式与呼吸开始，前两周会刻意控制负荷，等动作稳定后再逐步加量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每周需要投入多少时间，才能看到体能变化？</button>
+          <div class="faq-a">多数课程安排为每周两到四次，每次约六十分钟。按周期完成训练并配合规律睡眠，通常在四到六周后能感受到耐力与动作质量的明显改善。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">实战模拟课程是否存在受伤风险？</button>
+          <div class="faq-a">所有情境训练都做了安全降阶与场地保护，教练会在训练前确认学员的状态与器械条件。负重与障碍模块均设置渐进路径，不要求一次性达到高强度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">训练之外，是否提供营养与恢复方面的建议？</button>
+          <div class="faq-a">部分课程包含营养与恢复讲解，教练会给出蛋白质摄入、训练后补给与睡眠管理的基础建议，并针对个人情况调整，不做极端饮食要求。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以中途调整课程或暂停一段时间吗？</button>
+          <div class="faq-a">可以提前与教练沟通调整训练节奏或申请课程延期，我们会根据你的身体状态与时间安排，重新规划剩余周期的训练方案。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入特警肌肉精牛，开始你的第一个训练周期</h2>
+          <p>留下你的联系方式，教练团队会在一个工作日内与你确认体测时间与适合的课程方向。也可以直接拨打电话咨询当期名额。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label class="sr-only" for="joinPhone">手机号码</label>
+          <input id="joinPhone" type="tel" placeholder="输入手机号，预约体测" required>
+          <button class="btn btn-primary" type="submit">预约体测</button>
+          <p class="note" style="flex-basis:100%">提交即表示同意接收训练安排相关通知，我们不会向你发送无关信息。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>特警肌肉精牛</h3>
+        <p>硬核体能训练社群，专注力量、耐力与实战情境相融合的系统训练，用可量化的周期计划帮助训练者稳步进步。</p>
+      </div>
+      <div>
+        <h3>课程入口</h3>
+        <ul>
+          <li><a href="#courses">全部训练课程</a></li>
+          <li><a href="#method">训练周期解析</a></li>
+          <li><a href="#people">学员口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社群服务</h3>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约体测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>电话：400-826-1198</li>
+          <li>邮箱：team@jingniu-fit.example</li>
+          <li>训练基地：城市新区体能中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 特警肌肉精牛 · 硬核体能训练社群</span>
+      <span>特警肌肉精牛 | 体能塑造 | 硬核训练</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="modal-close" type="button" data-close>✕</button>
+    <h3 id="reportTitle">反馈与建议</h3>
+    <p>如果你对课程安排、训练强度或页面内容有建议，可以在这里告诉我们，教练团队会认真查看。</p>
+    <label for="reportText">你的反馈内容</label>
+    <textarea id="reportText" placeholder="请描述你遇到的问题或建议"></textarea>
+    <div style="margin-top:1rem;text-align:right">
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"特警肌肉精牛",
+  "alternateName":"特警肌肉精牛硬核体能训练社群",
+  "description":"特警肌肉精牛专注硬核体能塑造，提供力量训练、耐力循环与实战情境模拟等系统课程。",
+  "url":"https://jingniu-fit.example/",
+  "telephone":"400-826-1198",
+  "areaServed":"中国",
+  "knowsAbout":["特警肌肉精牛","特警健身训练营","体能塑造","硬核训练"],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"零基础力量塑性计划"},"price":"1280","priceCurrency":"CNY"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"复合动作力量进阶营"},"price":"2480","priceCurrency":"CNY"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"特警实战体能模拟营"},"price":"3280","priceCurrency":"CNY"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#courseGrid .card');
+  var searchInput=document.getElementById('courseSearch');
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all'||card.dataset.cat===activeCat);
+      var name=(card.dataset.name||'').toLowerCase();
+      var kwOk=(kw===''||name.indexOf(kw)>-1);
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      activeCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='👍 '+(base-1);
+        btn.dataset.count=base-1;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='👍 '+(base+1);
+        btn.dataset.count=base+1;
+        toast('已为这条反馈点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'收藏':'已收藏';
+      toast(on?'已取消收藏':'已加入收藏');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      toast(on?'已收藏该学员反馈':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0]+'#top';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('首页链接已复制');}).catch(function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('已提示分享链接：'+url);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 报名表单 */
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var phone=document.getElementById('joinPhone').value.replace(/\s/g,'');
+    if(!/^1\d{10}$/.test(phone)){
+      toast('请输入正确的 11 位手机号码');
+      document.getElementById('joinPhone').focus();
+      return;
+    }
+    toast('预约成功，教练将在 1 个工作日内与你联系');
+    this.reset();
+  });
+
+  /* 反馈弹窗 */
+  var reportModal=document.getElementById('reportModal');
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){reportModal.classList.remove('show');reportModal.setAttribute('aria-hidden','true');}
+  });
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal){reportModal.classList.remove('show');reportModal.setAttribute('aria-hidden','true');}
+  });
+  reportModal.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){
+      reportModal.classList.remove('show');
+      reportModal.setAttribute('aria-hidden','true');
+    });
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var text=document.getElementById('reportText').value.trim();
+    if(!text){toast('请先填写反馈内容');return;}
+    reportModal.classList.remove('show');
+    reportModal.setAttribute('aria-hidden','true');
+    document.getElementById('reportText').value='';
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('nav.main-nav a');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id=en.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+  </html>
